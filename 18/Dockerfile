@@ -4,15 +4,11 @@ MAINTAINER madebymode
 
 # Build arguments
 ARG INSTALL_CHROME=false
+ARG INSTALL_BUILD_TOOLS=false
 ARG GULP_VERSION=""
 
 # Install all dependencies in a single layer, then remove build deps
 RUN apk add --no-cache --virtual .build-deps \
-        make \
-        gcc \
-        g++ \
-        python3 \
-        py3-pip \
         autoconf \
         automake \
         libtool \
@@ -46,6 +42,15 @@ RUN apk add --no-cache --virtual .build-deps \
             ttf-freefont \
             ttf-dejavu \
             fontconfig; \
+    fi \
+    && if [ "$INSTALL_BUILD_TOOLS" = "true" ]; then \
+        apk add --no-cache \
+            make \
+            gcc \
+            g++ \
+            python3 \
+            py3-pip \
+            vips-dev; \
     fi \
     && npm install -g yarn --force \
     && if [ -n "$GULP_VERSION" ]; then \

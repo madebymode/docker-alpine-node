@@ -112,7 +112,7 @@ for v in "${VERSIONS[@]}"; do
       "full")
         DIR="$v"
         TAG="mxmd/node:v${v}-full"
-        BUILD_ARGS="--build-arg NODE_VERSION=${v} --build-arg INSTALL_CHROME=true"
+        BUILD_ARGS="--build-arg NODE_VERSION=${v} --build-arg INSTALL_CHROME=true --build-arg INSTALL_BUILD_TOOLS=true"
         ;;
       "gulp4")
         DIR="$v"
@@ -127,12 +127,12 @@ for v in "${VERSIONS[@]}"; do
       "gulp4-full")
         DIR="$v"
         TAG="mxmd/node:v${v}-gulp4-full"
-        BUILD_ARGS="--build-arg NODE_VERSION=${v} --build-arg GULP_VERSION=4.0.0 --build-arg INSTALL_CHROME=true"
+        BUILD_ARGS="--build-arg NODE_VERSION=${v} --build-arg GULP_VERSION=4.0.0 --build-arg INSTALL_CHROME=true --build-arg INSTALL_BUILD_TOOLS=true"
         ;;
       "gulp5-full")
         DIR="$v"
         TAG="mxmd/node:v${v}-gulp5-full"
-        BUILD_ARGS="--build-arg NODE_VERSION=${v} --build-arg GULP_VERSION=5.0.0 --build-arg INSTALL_CHROME=true"
+        BUILD_ARGS="--build-arg NODE_VERSION=${v} --build-arg GULP_VERSION=5.0.0 --build-arg INSTALL_CHROME=true --build-arg INSTALL_BUILD_TOOLS=true"
         ;;
     esac
     

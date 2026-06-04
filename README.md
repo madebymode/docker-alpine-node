@@ -46,13 +46,13 @@ Available versions of our images along with their Docker Hub links:
 
 #### Image Types
 
-**Standard Images** (e.g., `18`, `20`, `22`): Include Node.js with essential build tools and dependencies for front-end asset compilation:
-- Build tools (make, gcc, g++, python3) for native module compilation
+**Standard Images** (e.g., `18`, `20`, `22`): Include Node.js with runtime dependencies for front-end asset compilation:
 - Image processing libraries (libpng, libjpeg-turbo, libwebp) for imagemin and asset optimization
 - Git, curl, wget, bash for package management and build scripts
 
 **Full Images** (with `-full` suffix): Include everything from standard images plus:
 - Chromium browser for headless testing and screenshot generation during builds
+- Build tools (make, gcc, g++, python3) and vips-dev for native module compilation
 - Additional Chrome dependencies for Puppeteer-based build tasks
 - Pre-configured environment variables for Puppeteer integration
 

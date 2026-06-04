@@ -1,12 +1,12 @@
 # Docker Alpine Node.js 22
 
-Alpine Linux based Docker image with Node.js 22.x, yarn, and development tools.
+Alpine Linux based Docker image with Node.js 22.x, yarn, and front-end build dependencies.
 
 ## Features
 
 - Node.js 22.x
 - yarn package manager
-- Essential build tools (gcc, g++, make, python3)
+- Native build tools on `-full` variants (gcc, g++, make, python3, vips-dev)
 - Non-root node user with sudo access
 - Multi-architecture support (AMD64/ARM64)
 
