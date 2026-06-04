@@ -52,7 +52,7 @@ Available versions of our images along with their Docker Hub links:
 
 **Full Images** (with `-full` suffix): Include everything from standard images plus:
 - Chromium browser for headless testing and screenshot generation during builds
-- Build tools (make, gcc, g++, python3) and vips-dev for native module compilation
+- Build tools and image headers (make, gcc, g++, python3, autoconf, automake, libtool, nasm, image dev packages, vips-dev) for native module compilation
 - Additional Chrome dependencies for Puppeteer-based build tasks
 - Pre-configured environment variables for Puppeteer integration
 

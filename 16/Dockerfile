@@ -9,6 +9,11 @@ ARG GULP_VERSION=""
 
 # Install all dependencies in a single layer, then remove build deps
 RUN apk add --no-cache --virtual .build-deps \
+        make \
+        gcc \
+        g++ \
+        python3 \
+        py3-pip \
         autoconf \
         automake \
         libtool \
@@ -50,6 +55,15 @@ RUN apk add --no-cache --virtual .build-deps \
             g++ \
             python3 \
             py3-pip \
+            autoconf \
+            automake \
+            libtool \
+            nasm \
+            libpng-dev \
+            libjpeg-turbo-dev \
+            giflib-dev \
+            tiff-dev \
+            zlib-dev \
             vips-dev; \
     fi \
     && npm install -g yarn --force \

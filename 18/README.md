@@ -6,7 +6,7 @@ Alpine Linux based Docker image with Node.js 18.x, yarn, and front-end build dep
 
 - Node.js 18.x
 - yarn package manager
-- Native build tools on `-full` variants (gcc, g++, make, python3, vips-dev)
+- Native build tools and image headers on `-full` variants
 - Non-root node user with sudo access
 - Multi-architecture support (AMD64/ARM64)
 
